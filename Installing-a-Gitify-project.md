@@ -1,5 +1,3 @@
-Installing a Gitify Project
-===================
 ### Table of contents
 * [Prerequisites](#prerequisites)
 * [Cloning and configuring](#cloning-and-configuring)
