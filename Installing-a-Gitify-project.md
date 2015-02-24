@@ -40,7 +40,7 @@ The result should look like this:
     Manager Language [en]: 
     Manager User [gitify_test_admin]: admin
     Database Password [generated]: 
-    Manager Email: rmrijkeboer@gmail.com
+    Manager Email: gitify@gmail.com
     Running MODX Setup...
     Done! Time: 133,557ms | Memory Usage: 2.25 mb | Peak Memory Usage: 2.31 mb
 ### <a name="installpackages"></a>Installing the packages
