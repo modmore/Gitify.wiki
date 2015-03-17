@@ -1,3 +1,5 @@
+When you built a site with Gitify, and committed the data to a repository, you will at some point need to use the data to set up a copy of that site. This tutorial outlines that process. 
+
 ### Table of contents
 * [Prerequisites](#prerequisites)
 * [Cloning and configuring](#cloning-and-configuring)
